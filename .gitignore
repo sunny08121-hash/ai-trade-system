@@ -1,0 +1,58 @@
+# ===== Secrets =====
+.env
+*.env.local
+*.pem
+*.key
+
+# ===== Python =====
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# ===== Runtime data (gigabytes) =====
+backend/trade_assistant.db
+backend/trade_assistant.db-shm
+backend/trade_assistant.db-wal
+backend/ml_models/
+doris-data/
+doris-backup-*/
+
+# 离线数据 zip / csv 体积巨大，下载后放入 data/
+# 目录结构保留，内容忽略
+data/*.zip
+data/*.csv
+data/个股/
+data/退市股票/
+data/指数/
+!data/README.md
+!data/.gitkeep
+
+# 样本数据（~6 MB，入仓库供开箱体验：40 只 A 股 2020 至今日线）
+!data/sample/
+!data/sample/**
+
+# ===== Node =====
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+node_modules/
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===== Temp =====
+*.tmp
+*.bak
+*.swp
+/tmp/

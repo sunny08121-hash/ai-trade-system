@@ -1,0 +1,41 @@
+TS代码,股票代码,股票名称,地域,所属行业,股票全称,英文全称,拼音缩写,市场类型,交易所代码,上市日期,实控人名称,实控人企业性质
+000001.SZ,000001,平安银行,深圳,银行,平安银行股份有限公司,"Ping An Bank Co., Ltd.",PAYH,主板,SZSE,19910403,无实际控制人,其他
+000002.SZ,000002,万科Ａ,深圳,全国地产,万科企业股份有限公司,"China Vanke Co.,Ltd.",WKA,主板,SZSE,19910129,无实际控制人,其他
+000063.SZ,000063,中兴通讯,深圳,通信设备,中兴通讯股份有限公司,ZTE Corporation,ZXTX,主板,SZSE,19971118,无实际控制人,其他
+000333.SZ,000333,美的集团,广东,家用电器,美的集团股份有限公司,"Midea Group Co., Ltd",MDJT,主板,SZSE,20130918,何享健,民营企业
+000568.SZ,000568,泸州老窖,四川,白酒,泸州老窖股份有限公司,"Luzhou Laojiao Co.,Ltd",LZLJ,主板,SZSE,19940509,泸州市国有资产监督管理委员会,地方国有企业
+000651.SZ,000651,格力电器,广东,家用电器,珠海格力电器股份有限公司,"Gree Electric Appliances,Inc.of Zhuhai",GLDQ,主板,SZSE,19961118,无实际控制人,其他
+000725.SZ,000725,京东方Ａ,北京,元器件,京东方科技集团股份有限公司,"Boe Technology Group Co.,Ltd.",JDFA,主板,SZSE,20010112,北京市人民政府国有资产监督管理委员会,地方国有企业
+000858.SZ,000858,五粮液,四川,白酒,宜宾五粮液股份有限公司,"Wuliangye Yibin Co.,Ltd.",WLY,主板,SZSE,19980427,宜宾市政府国有资产监督管理委员会,地方国有企业
+002230.SZ,002230,科大讯飞,安徽,软件服务,科大讯飞股份有限公司,"Iflytek Co.,ltd.",KDXF,主板,SZSE,20080512,刘庆峰,民营企业
+002415.SZ,002415,海康威视,浙江,IT设备,杭州海康威视数字技术股份有限公司,"Hangzhou Hikvision Digital Technology Co.,Ltd.",HKWS,主板,SZSE,20100528,国务院国有资产监督管理委员会,中央企业
+002594.SZ,002594,比亚迪,深圳,汽车整车,比亚迪股份有限公司,BYD Company Limited,BYD,主板,SZSE,20110630,王传福,民营企业
+300015.SZ,300015,爱尔眼科,湖南,医疗保健,爱尔眼科医院集团股份有限公司,"Aier Eye Hospital Group Co.,Ltd.",AEYK,创业板,SZSE,20091030,陈邦,民营企业
+300059.SZ,300059,东方财富,上海,证券,东方财富信息股份有限公司,"East Money Information Co., Ltd.",DFCF,创业板,SZSE,20100319,其实,民营企业
+300750.SZ,300750,宁德时代,福建,电气设备,宁德时代新能源科技股份有限公司,"Contemporary Amperex Technology Co., Ltd.",NDSD,创业板,SZSE,20180611,曾毓群,外资
+300760.SZ,300760,迈瑞医疗,深圳,医疗保健,深圳迈瑞生物医疗电子股份有限公司,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",MRYL,创业板,SZSE,20181016,李西廷,外资
+600028.SH,600028,中国石化,北京,石油加工,中国石油化工股份有限公司,China Petroleum & Chemical Corporation,ZGSH,主板,SSE,20010808,国务院国有资产监督管理委员会,中央企业
+600030.SH,600030,中信证券,深圳,证券,中信证券股份有限公司,CITIC Securities Company Limited,ZXZQ,主板,SSE,20030106,无实际控制人,其他
+600036.SH,600036,招商银行,深圳,银行,招商银行股份有限公司,"China Merchants Bank Co., Ltd.",ZSYH,主板,SSE,20020409,无实际控制人,其他
+600104.SH,600104,上汽集团,上海,汽车整车,上海汽车集团股份有限公司,SAIC Motor Corporation Limited,SQJT,主板,SSE,19971125,上海市国有资产监督管理委员会,地方国有企业
+600276.SH,600276,恒瑞医药,江苏,化学制药,江苏恒瑞医药股份有限公司,"Jiangsu Hengrui Pharmaceuticals Co.,Ltd",HRYY,主板,SSE,20001018,孙飘扬,民营企业
+600519.SH,600519,贵州茅台,贵州,白酒,贵州茅台酒股份有限公司,"Kweichow Moutai Co.,Ltd.",GZMT,主板,SSE,20010827,贵州省人民政府国有资产监督管理委员会,地方国有企业
+600585.SH,600585,海螺水泥,安徽,水泥,安徽海螺水泥股份有限公司,Anhui Conch Cement Company Limited,HLSN,主板,SSE,20020207,安徽省人民政府国有资产监督管理委员会,地方国有企业
+600690.SH,600690,海尔智家,山东,家用电器,海尔智家股份有限公司,"Haier Smart Home Co.,Ltd.",HEZJ,主板,SSE,19931119,海尔集团公司,集体企业
+600760.SH,600760,中航沈飞,山东,航空,中航沈飞股份有限公司,AVIC Shenyang Aircraft Company Limited,ZHSF,主板,SSE,19961011,国务院国有资产监督管理委员会,中央企业
+600887.SH,600887,伊利股份,内蒙,乳制品,内蒙古伊利实业集团股份有限公司,"Inner Mongolia Yili Industrial Group Co.,Ltd.",YLGF,主板,SSE,19960312,无实际控制人,其他
+600900.SH,600900,长江电力,北京,水力发电,中国长江电力股份有限公司,"China Yangtze Power Co.,Ltd.",CJDL,主板,SSE,20031118,国务院国有资产监督管理委员会,中央企业
+601012.SH,601012,隆基绿能,陕西,电气设备,隆基绿能科技股份有限公司,"LONGi Green Energy Technology Co., Ltd.",LJLN,主板,SSE,20120411,李振国,民营企业
+601088.SH,601088,中国神华,北京,煤炭开采,中国神华能源股份有限公司,China Shenhua Energy Company Limited,ZGSH,主板,SSE,20071009,国务院国有资产监督管理委员会,中央企业
+601318.SH,601318,中国平安,深圳,保险,中国平安保险(集团)股份有限公司,"Ping An Insurance (Group) Company of China,Ltd.",ZGPA,主板,SSE,20070301,无实际控制人,其他
+601398.SH,601398,工商银行,北京,银行,中国工商银行股份有限公司,Industrial and Commercial Bank of China Limited,GSYH,主板,SSE,20061027,无实际控制人,其他
+601633.SH,601633,长城汽车,河北,汽车整车,长城汽车股份有限公司,Great Wall Motor Company Limited,CCQC,主板,SSE,20110928,魏建军,民营企业
+601668.SH,601668,中国建筑,北京,建筑工程,中国建筑股份有限公司,China State Construction Engineering Corporation Limited,ZGJZ,主板,SSE,20090729,国务院国有资产监督管理委员会,中央企业
+601766.SH,601766,中国中车,北京,运输设备,中国中车股份有限公司,CRRC Corporation Limited,ZGZC,主板,SSE,20080818,国务院国有资产监督管理委员会,中央企业
+601857.SH,601857,中国石油,北京,石油开采,中国石油天然气股份有限公司,PetroChina Company Limited,ZGSY,主板,SSE,20071105,国务院国有资产监督管理委员会,中央企业
+601888.SH,601888,中国中免,北京,旅游服务,中国旅游集团中免股份有限公司,China Tourism Group Duty Free Corporation Limited,ZGZM,主板,SSE,20091015,国务院国有资产监督管理委员会,中央企业
+601899.SH,601899,紫金矿业,福建,铜,紫金矿业集团股份有限公司,Zijin Mining Group Company Limited,ZJKY,主板,SSE,20080425,上杭县财政局,地方国有企业
+603259.SH,603259,药明康德,江苏,化学制药,无锡药明康德新药开发股份有限公司,"WuXi AppTec Co., Ltd.",YMKD,主板,SSE,20180508,Ge Li(李革),外资
+603288.SH,603288,海天味业,广东,食品,佛山市海天调味食品股份有限公司,Foshan Haitian Flavouring and Food Company Ltd.,HTWY,主板,SSE,20140211,庞康,民营企业
+688111.SH,688111,金山办公,北京,软件服务,北京金山办公软件股份有限公司,"Beijing Kingsoft Office Software, Inc.",JSBG,科创板,SSE,20191118,雷军,自然人
+688981.SH,688981,中芯国际,上海,半导体,中芯国际集成电路制造有限公司,Semiconductor Manufacturing International Corporation,ZXGJ,科创板,SSE,20200716,无实际控制人,其他
